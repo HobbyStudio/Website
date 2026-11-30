@@ -456,66 +456,65 @@ body::before {
 }
 
 /* ===== TEAM SECTION ===== */
+#team.section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+#team .section-header {
+    margin-bottom: 1.5rem;
+}
+
 .team-section {
     background: linear-gradient(135deg, rgba(123, 47, 247, 0.04), rgba(0, 229, 255, 0.03));
     border: 1px solid var(--border-color);
     border-radius: 16px;
-    padding: 3rem;
-    margin-top: 2rem;
+    padding: 1rem;
 }
 
 .team-members {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    justify-items: center;
-    gap: 1rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.65rem;
 }
 
 .team-member {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-    padding: 1.5rem 1rem;
-    border-radius: 14px;
+    gap: 0.7rem;
+    min-width: 0;
+    padding: 0.65rem 0.75rem;
+    border-radius: 12px;
     background: var(--bg-card);
     border: 1px solid var(--border-color);
-    border-bottom: 2px solid transparent;
-    transition: all 0.4s ease;
-    width: 100%;
-    aspect-ratio: 1 / 1;
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
 }
 
 .team-member:hover {
     background: var(--bg-card-hover);
     border-color: rgba(123, 47, 247, 0.2);
-    border-bottom-color: var(--accent-primary);
-    transform: translateY(-5px);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
 }
 
 .team-member .avatar {
-    width: 72px;
-    height: 72px;
-    border-radius: 16px;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    border-radius: 50%;
     object-fit: cover;
     border: 2px solid var(--border-color);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s ease;
+    transition: border-color 0.25s ease;
 }
 
 .team-member:hover .avatar {
     border-color: var(--accent-primary);
-    box-shadow: 0 4px 20px var(--accent-glow);
-    transform: scale(1.05);
 }
 
 .team-member > span {
+    flex: 1;
     color: var(--text-primary);
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     font-weight: 600;
-    text-align: center;
     line-height: 1.3;
 }
 
@@ -920,7 +919,7 @@ body::before {
     }
 
     .team-section {
-        padding: 2.5rem;
+        padding: 1rem;
     }
 
     .privacy-page .privacy-container {
@@ -934,6 +933,15 @@ body::before {
 
 /* --- Tablet Portrait (600px – 767px) --- */
 @media (max-width: 767px) {
+    #team.section {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    #team .section-header {
+        margin-bottom: 1rem;
+    }
+
     .navbar {
         padding: 0.75rem 1.2rem;
     }
@@ -1004,11 +1012,12 @@ body::before {
     }
 
     .team-section {
-        padding: 2rem 1.5rem;
+        padding: 0.75rem;
     }
 
     .team-members {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.5rem;
     }
 
     .team-member span {
@@ -1016,12 +1025,9 @@ body::before {
     }
 
     .team-member .avatar {
-        width: 60px;
-        height: 60px;
-    }
-
-    .team-member {
-        padding: 1rem;
+        width: 34px;
+        height: 34px;
+        flex-basis: 34px;
     }
 
     .footer {
@@ -1141,26 +1147,28 @@ body::before {
     }
 
     .team-section {
-        padding: 1.5rem 1.2rem;
+        padding: 0.65rem;
         border-radius: 12px;
     }
 
     .team-members {
-        grid-template-columns: 1fr;
-        gap: 0.8rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.45rem;
     }
 
     .team-member {
-        padding: 1rem;
+        gap: 0.45rem;
+        padding: 0.55rem;
     }
 
     .team-member .avatar {
-        width: 54px;
-        height: 54px;
+        width: 30px;
+        height: 30px;
+        flex-basis: 30px;
     }
 
     .team-member span {
-        font-size: 0.75rem;
+        font-size: 0.72rem;
     }
 
     .social-links a {
@@ -1277,25 +1285,27 @@ body::before {
     }
 
     .team-section {
-        padding: 1.2rem 1rem;
+        padding: 0.55rem;
     }
 
     .team-members {
-        grid-template-columns: 1fr;
-        gap: 0.6rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.4rem;
     }
 
     .team-member {
-        padding: 0.8rem;
+        gap: 0.35rem;
+        padding: 0.5rem 0.4rem;
     }
 
     .team-member .avatar {
-        width: 48px;
-        height: 48px;
+        width: 28px;
+        height: 28px;
+        flex-basis: 28px;
     }
 
     .team-member span {
-        font-size: 0.7rem;
+        font-size: 0.68rem;
     }
 
     .privacy-page .privacy-container {
