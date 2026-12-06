@@ -455,131 +455,6 @@ body::before {
     border-bottom-color: var(--accent-secondary);
 }
 
-/* ===== TEAM SECTION ===== */
-#team.section {
-    padding-top: 3rem;
-    padding-bottom: 3rem;
-}
-
-#team .section-header {
-    margin-bottom: 1.5rem;
-}
-
-.team-section {
-    background: linear-gradient(135deg, rgba(123, 47, 247, 0.04), rgba(0, 229, 255, 0.03));
-    border: 1px solid var(--border-color);
-    border-radius: 16px;
-    padding: 1rem;
-}
-
-.team-members {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.65rem;
-}
-
-.team-member {
-    display: flex;
-    align-items: center;
-    gap: 0.7rem;
-    min-width: 0;
-    padding: 0.65rem 0.75rem;
-    border-radius: 12px;
-    background: var(--bg-card);
-    border: 1px solid var(--border-color);
-    transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
-}
-
-.team-member:hover {
-    background: var(--bg-card-hover);
-    border-color: rgba(123, 47, 247, 0.2);
-    transform: translateY(-2px);
-}
-
-.team-member .avatar {
-    width: 38px;
-    height: 38px;
-    flex: 0 0 38px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid var(--border-color);
-    transition: border-color 0.25s ease;
-}
-
-.team-member:hover .avatar {
-    border-color: var(--accent-primary);
-}
-
-.team-member > span {
-    flex: 1;
-    color: var(--text-primary);
-    font-size: 0.85rem;
-    font-weight: 600;
-    line-height: 1.3;
-}
-
-.role-tags {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.35rem;
-}
-
-.role-tag {
-    display: inline-block;
-    padding: 0.15rem 0.5rem;
-    font-size: 0.6rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    border-radius: 3px;
-}
-
-.role-tag.dev {
-    background: rgba(123, 47, 247, 0.15);
-    color: #b07aff;
-    border: 1px solid rgba(123, 47, 247, 0.25);
-}
-
-.role-tag.design {
-    background: rgba(255, 183, 77, 0.12);
-    color: #ffb74d;
-    border: 1px solid rgba(255, 183, 77, 0.25);
-}
-
-.role-tag.test {
-    background: rgba(0, 229, 255, 0.1);
-    color: var(--accent-secondary);
-    border: 1px solid rgba(0, 229, 255, 0.2);
-}
-
-.social-links {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-}
-
-.social-links a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.06);
-    transition: background 0.3s ease, transform 0.3s ease;
-}
-
-.social-links a:hover {
-    background: rgba(123, 47, 247, 0.2);
-    transform: scale(1.15);
-}
-
-.social-links a img {
-    width: 16px;
-    height: 16px;
-}
-
 /* ===== CONTACT ===== */
 .contact-section {
     scroll-margin-top: 5rem;
@@ -851,10 +726,6 @@ body::before {
         padding: 3rem;
     }
 
-    .team-section {
-        padding: 3.5rem;
-    }
-
     .privacy-page .privacy-container {
         max-width: 860px;
     }
@@ -926,10 +797,6 @@ body::before {
         padding: 2rem;
     }
 
-    .team-section {
-        padding: 1rem;
-    }
-
     .privacy-page .privacy-container {
         padding: 5.5rem 1.5rem 3rem;
     }
@@ -941,15 +808,6 @@ body::before {
 
 /* --- Tablet Portrait (600px – 767px) --- */
 @media (max-width: 767px) {
-    #team.section {
-        padding-top: 2rem;
-        padding-bottom: 2rem;
-    }
-
-    #team .section-header {
-        margin-bottom: 1rem;
-    }
-
     .navbar {
         padding: 0.75rem 1.2rem;
     }
@@ -1017,25 +875,6 @@ body::before {
 
     .game-card .card-actions {
         gap: 1rem;
-    }
-
-    .team-section {
-        padding: 0.75rem;
-    }
-
-    .team-members {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.5rem;
-    }
-
-    .team-member span {
-        font-size: 0.8rem;
-    }
-
-    .team-member .avatar {
-        width: 34px;
-        height: 34px;
-        flex-basis: 34px;
     }
 
     .footer {
@@ -1154,41 +993,6 @@ body::before {
         padding: 0.3rem 0;
     }
 
-    .team-section {
-        padding: 0.65rem;
-        border-radius: 12px;
-    }
-
-    .team-members {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.45rem;
-    }
-
-    .team-member {
-        gap: 0.45rem;
-        padding: 0.55rem;
-    }
-
-    .team-member .avatar {
-        width: 30px;
-        height: 30px;
-        flex-basis: 30px;
-    }
-
-    .team-member span {
-        font-size: 0.72rem;
-    }
-
-    .social-links a {
-        width: 26px;
-        height: 26px;
-    }
-
-    .social-links a img {
-        width: 14px;
-        height: 14px;
-    }
-
     .footer {
         padding: 1.5rem 1rem;
     }
@@ -1292,30 +1096,6 @@ body::before {
         height: 36px;
     }
 
-    .team-section {
-        padding: 0.55rem;
-    }
-
-    .team-members {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.4rem;
-    }
-
-    .team-member {
-        gap: 0.35rem;
-        padding: 0.5rem 0.4rem;
-    }
-
-    .team-member .avatar {
-        width: 28px;
-        height: 28px;
-        flex-basis: 28px;
-    }
-
-    .team-member span {
-        font-size: 0.68rem;
-    }
-
     .privacy-page .privacy-container {
         padding: 4rem 0.8rem 1.5rem;
     }
@@ -1361,16 +1141,6 @@ body::before {
         align-items: center;
     }
 
-    .team-member a,
-    .social-links a {
-        padding: 0.3rem;
-        min-height: 44px;
-        min-width: 44px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-    }
-
     .privacy-page .back-link {
         min-height: 44px;
         display: inline-flex;
@@ -1385,10 +1155,6 @@ body::before {
     .game-card:hover {
         transform: none;
         box-shadow: none;
-    }
-
-    .team-member:hover {
-        transform: none;
     }
 
     .game-card .store-badge img:hover {
