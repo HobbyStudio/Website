@@ -428,22 +428,6 @@ button {
     to { transform: translateX(3%) skewX(4deg); opacity: 1; }
 }
 
-.hero-caustics {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    opacity: .22;
-    mix-blend-mode: soft-light;
-    background:
-        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, .8) 0 2px, transparent 3px) 0 0 / 46px 46px,
-        radial-gradient(circle at 70% 60%, rgba(255, 255, 255, .7) 0 1.5px, transparent 2.5px) 0 0 / 64px 64px;
-    animation: caustics 18s linear infinite;
-}
-
-@keyframes caustics {
-    to { background-position: 460px 230px, -640px 320px; }
-}
-
 .bubbles {
     position: absolute;
     inset: 0;
@@ -1784,33 +1768,6 @@ button {
     text-shadow: 0 0 30px rgba(255, 201, 60, .45);
 }
 
-.play-inner > p {
-    margin: 16px auto 0;
-    max-width: 560px;
-    color: #d3e8fb;
-    font-size: 1.1rem;
-}
-
-.play-points {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    margin: 26px 0 32px;
-    padding: 0;
-    list-style: none;
-}
-
-.play-points li {
-    padding: 9px 16px;
-    border-radius: 999px;
-    border: 1px solid rgba(53, 240, 255, .35);
-    background: rgba(2, 12, 30, .6);
-    font: 700 .9rem/1 var(--label);
-    letter-spacing: .16em;
-    text-transform: uppercase;
-}
-
 /* ---------- footer ---------- */
 .site-footer {
     display: flex;
@@ -2073,14 +2030,6 @@ button {
         letter-spacing: .1em;
     }
 
-    .play .hero-actions {
-        flex-direction: column;
-        width: 100%;
-    }
-
-    .play .hero-actions .btn {
-        width: 100%;
-    }
 
     .crew-tabs {
         display: grid;
@@ -2191,8 +2140,7 @@ button {
         transition-duration: .01ms !important;
     }
 
-    .bubbles,
-    .hero-caustics {
+    .bubbles {
         display: none;
     }
 
