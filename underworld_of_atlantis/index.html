@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underworld of Atlantis &mdash; Open-world crime under the sea | Hobby Studio</title>
+    <meta name="description" content="Underworld of Atlantis is an open-world underwater crime caper for Android, iPhone and iPad. Play as four heroes, pull off heists, outrun the Dolphin PD, race hover cars and face the Kraken.">
+    <meta name="theme-color" content="#020814">
+    <link rel="canonical" href="https://hobbystudio.github.io/Website/underworld_of_atlantis/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hobby Studio">
+    <meta property="og:title" content="Underworld of Atlantis &mdash; Everybody's underwater.">
+    <meta property="og:description" content="Four heroes. One sunken neon city. Heists, police chases, hover-car races and the Kraken.">
+    <meta property="og:url" content="https://hobbystudio.github.io/Website/underworld_of_atlantis/">
+    <meta property="og:image" content="https://hobbystudio.github.io/Website/underworld_of_atlantis/media/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@hobbystudio25">
+    <link rel="icon" href="../statics/GameLogos/UnderworldOfAtlantis.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lilita+One&amp;family=Orbitron:wght@800&amp;family=Rajdhani:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="game.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Underworld of Atlantis",
+        "url": "https://hobbystudio.github.io/Website/underworld_of_atlantis/",
+        "image": "https://hobbystudio.github.io/Website/underworld_of_atlantis/media/og.jpg",
+        "description": "An open-world underwater crime caper. Play as four heroes, pull off heists, outrun the Dolphin PD, race hover cars and face the Kraken.",
+        "genre": ["Action", "Adventure", "Open world"],
+        "gamePlatform": ["Android", "iOS", "iPadOS"],
+        "playMode": "SinglePlayer",
+        "author": {"@type": "Organization", "name": "Hobby Studio", "url": "https://hobbystudio.github.io/Website/"}
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-nav" data-nav>
+        <a class="nav-brand" href="#top" aria-label="Underworld of Atlantis, back to top">
+            <img src="media/logo.webp" alt="" width="1200" height="377">
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+            <span class="visually-hidden">Menu</span>
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+        <nav class="nav-menu" id="nav-menu" aria-label="Underworld of Atlantis">
+            <a href="#story">Story</a>
+            <a href="#crew">Crew</a>
+            <a href="#features">Features</a>
+            <a href="#atlantis">Atlantis</a>
+            <a href="#missions">Missions</a>
+            <a href="#gallery">Gallery</a>
+            <a class="nav-home" href="../index.html">Hobby Studio</a>
+            <a class="nav-cta" href="#play">Coming soon</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="top" aria-labelledby="hero-title">
+            <div class="hero-media" aria-hidden="true">
+                <img src="media/keyart-1920.webp" srcset="media/keyart-960.webp 960w, media/keyart-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" fetchpriority="high" data-parallax>
+            </div>
+            <div class="hero-rays" aria-hidden="true"></div>
+            <div class="hero-caustics" aria-hidden="true"></div>
+            <div class="bubbles" aria-hidden="true" data-bubbles></div>
+
+            <div class="hero-inner">
+                <div class="hero-head">
+                    <p class="hero-eyebrow"><span>A crime caper in drowned Atlantis</span></p>
+                    <h1 id="hero-title" class="hero-logo">
+                        <img src="media/logo.webp" alt="Underworld of Atlantis" width="1200" height="377">
+                    </h1>
+                    <p class="hero-tagline">Everybody's underwater.</p>
+                </div>
+                <div class="hero-foot">
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#reel">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                            Watch the action
+                        </a>
+                        <a class="btn btn-ghost" href="#crew">Meet the crew</a>
+                    </div>
+                    <ul class="platforms" aria-label="Platforms">
+                        <li>Coming soon</li>
+                        <li>Google Play</li>
+                        <li>App Store</li>
+                        <li>iPhone &amp; iPad</li>
+                    </ul>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#pillars" aria-label="Scroll to the game overview"><span></span></a>
+        </section>
+
+        <section class="pillars" id="pillars" aria-label="The game at a glance">
+            <article class="pillar reveal">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26V12l6-4v18M10 26V6l8-3v23M18 26V10l10 4v12M2 26h28" /></svg>
+                <h2>Open world</h2>
+                <p>A neon city on Poseidon's ruins, with eight districts and the roads between them.</p>
+            </article>
+            <article class="pillar reveal">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h15l5 5v17H6zM21 5v5h5M11 15h10M11 20h10" /></svg>
+                <h2>Voiced story</h2>
+                <p>Four heroes, four parts, cutscenes and a fully narrated plot.</p>
+            </article>
+            <article class="pillar reveal">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 3.6 7.6 8.4 1-6.2 5.7 1.6 8.3L16 21.4l-7.4 4.2 1.6-8.3L4 11.6l8.4-1z" /></svg>
+                <h2>Six-star chases</h2>
+                <p>From officers on foot to Navy subs. The Dolphin PD never forgets a face.</p>
+            </article>
+            <article class="pillar reveal">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 20h26l-3-7H8zM8 13l3-5h10l3 5M7 24a2 2 0 1 0 0-.1M25 24a2 2 0 1 0 0-.1" /></svg>
+                <h2>Hover rides</h2>
+                <p>Seven kinds of craft, and not a single wheel among them.</p>
+            </article>
+            <article class="pillar reveal">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 14a11 11 0 0 1 22 0v5a4 4 0 0 1-4 4h-1v-9h5M5 14v5a4 4 0 0 0 4 4h1v-9H5M3 5l26 23" /></svg>
+                <h2>Fully offline</h2>
+                <p>No account, no third-party ads and no in-app purchases.</p>
+            </article>
+        </section>
+
+        <section class="story section" id="story" aria-labelledby="story-title">
+            <div class="story-grid">
+                <div class="story-copy reveal">
+                    <p class="kicker">The Big Splash</p>
+                    <h2 id="story-title" class="section-title">Eleven thousand years ago, the sea swallowed Atlantis whole.</h2>
+                    <p class="lead">Then the fish moved in, fixed the wiring and turned the lights back on&nbsp;&mdash; brighter than ever.</p>
+                    <p>Today Atlantis is squeezed by <strong>Don Moray</strong>: eel, loan shark and owner of Shell Loans. He runs the Barracuda Boys and half the Dolphin PD owes him a favour. In Atlantis everybody's underwater, and Moray makes sure they stay that way.</p>
+                    <p>What he really wants lies at the bottom of the Underworld, the trench where old Atlantis sank deepest. This week, four strangers are about to get in his way.</p>
+                </div>
+                <figure class="story-art reveal">
+                    <div class="holo-frame">
+                        <img src="media/crew-all-1600.webp" srcset="media/crew-all-800.webp 800w, media/crew-all-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="Flick, Gnash, Tank and Coralie walking side by side down a downtown Atlantis street" width="1600" height="793" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption><span>Gnash</span><span>Flick</span><span>Tank</span><span>Coralie</span></figcaption>
+                </figure>
+            </div>
+            <dl class="stats" aria-label="Underworld of Atlantis by the numbers">
+                <div class="stat reveal"><dt>Playable heroes</dt><dd data-count="4">4</dd></div>
+                <div class="stat reveal"><dt>Districts</dt><dd data-count="8">8</dd></div>
+                <div class="stat reveal"><dt>Doors to walk through</dt><dd data-count="32">32</dd></div>
+                <div class="stat reveal"><dt>Kinds of ride</dt><dd data-count="7">7</dd></div>
+                <div class="stat reveal"><dt>Wanted stars</dt><dd data-count="6">6</dd></div>
+                <div class="stat reveal"><dt>Story jobs</dt><dd data-count="9">9</dd></div>
+            </dl>
+        </section>
+
+        <section class="crew section" id="crew" aria-labelledby="crew-title" data-crew>
+            <div class="section-head reveal">
+                <p class="kicker">Meet the crew</p>
+                <h2 id="crew-title" class="section-title">Four strangers. One city to set straight.</h2>
+                <p>You play them one after another, each with a backstory and chapters of their own. When the story is over, switch to any of them.</p>
+            </div>
+
+            <div class="crew-shell">
+                <div class="crew-tabs" role="tablist" aria-label="Choose a hero">
+                    <button class="crew-tab" type="button" role="tab" id="tab-gnash" aria-controls="panel-gnash" aria-selected="true" style="--hero:#ff5252">
+                        <span class="crew-tab-num">01</span>
+                        <span class="crew-tab-name">Gnash</span>
+                        <span class="crew-tab-role">The Shark</span>
+                    </button>
+                    <button class="crew-tab" type="button" role="tab" id="tab-flick" aria-controls="panel-flick" aria-selected="false" tabindex="-1" style="--hero:#ffd23f">
+                        <span class="crew-tab-num">02</span>
+                        <span class="crew-tab-name">Flick</span>
+                        <span class="crew-tab-role">The Dolphin</span>
+                    </button>
+                    <button class="crew-tab" type="button" role="tab" id="tab-tank" aria-controls="panel-tank" aria-selected="false" tabindex="-1" style="--hero:#8ee04e">
+                        <span class="crew-tab-num">03</span>
+                        <span class="crew-tab-name">Tank</span>
+                        <span class="crew-tab-role">The Turtle</span>
+                    </button>
+                    <button class="crew-tab" type="button" role="tab" id="tab-coralie" aria-controls="panel-coralie" aria-selected="false" tabindex="-1" style="--hero:#ff5fb4">
+                        <span class="crew-tab-num">04</span>
+                        <span class="crew-tab-name">Coralie</span>
+                        <span class="crew-tab-role">The Mermaid</span>
+                    </button>
+                </div>
+
+                <article class="crew-panel is-active" role="tabpanel" id="panel-gnash" aria-labelledby="tab-gnash" tabindex="0" style="--hero:#ff5252">
+                    <div class="crew-watermark" aria-hidden="true">GNASH</div>
+                    <figure class="crew-portrait">
+                        <img src="media/crew-gnash.webp" alt="Gnash, a grey-blue shark in a red top, sunglasses on his head, standing under a neon gate" width="760" height="952" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="crew-info">
+                        <p class="crew-part">Part One &middot; Teeth</p>
+                        <h3>Gnash <span>The Shark</span></h3>
+                        <p class="crew-blurb">Big grin, bigger fists. Gnash muscles through anything that gets in the way.</p>
+                        <p>A bouncer from the Outer Reef, robbed at the gates of Atlantis on his first night. Gnash wants his pearls back.</p>
+                        <dl class="crew-facts">
+                            <div><dt>Playstyle</dt><dd>Bruiser</dd></div>
+                            <div><dt>Run speed</dt><dd>6.2 m/s</dd></div>
+                            <div><dt>Health</dt><dd>140</dd></div>
+                        </dl>
+                        <ul class="crew-stats" aria-label="Gnash's stats">
+                            <li style="--v:.62"><span>Speed</span><b></b></li>
+                            <li style="--v:.8"><span>Boost</span><b></b></li>
+                            <li style="--v:.9"><span>Health</span><b></b></li>
+                            <li style="--v:1"><span>Attack</span><b></b></li>
+                            <li style="--v:.5"><span>Agility</span><b></b></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="crew-panel" role="tabpanel" id="panel-flick" aria-labelledby="tab-flick" tabindex="0" style="--hero:#ffd23f">
+                    <div class="crew-watermark" aria-hidden="true">FLICK</div>
+                    <figure class="crew-portrait">
+                        <img src="media/crew-flick.webp" alt="Flick, a light-blue dolphin in a yellow top and pink headband, waving outside the Dolphin PD station" width="760" height="952" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="crew-info">
+                        <p class="crew-part">Part Two &middot; Badge</p>
+                        <h3>Flick <span>The Dolphin</span></h3>
+                        <p class="crew-blurb">Fastest feet in the city. Flips, dodges and out-runs the whole police force.</p>
+                        <p>The Dolphin PD's fastest rookie read Moray's ledger and found her own captain in it. Flick quit.</p>
+                        <dl class="crew-facts">
+                            <div><dt>Playstyle</dt><dd>Speedster</dd></div>
+                            <div><dt>Run speed</dt><dd>7.4 m/s</dd></div>
+                            <div><dt>Health</dt><dd>90</dd></div>
+                        </dl>
+                        <ul class="crew-stats" aria-label="Flick's stats">
+                            <li style="--v:.95"><span>Speed</span><b></b></li>
+                            <li style="--v:.9"><span>Boost</span><b></b></li>
+                            <li style="--v:.55"><span>Health</span><b></b></li>
+                            <li style="--v:.45"><span>Attack</span><b></b></li>
+                            <li style="--v:.9"><span>Agility</span><b></b></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="crew-panel" role="tabpanel" id="panel-tank" aria-labelledby="tab-tank" tabindex="0" style="--hero:#8ee04e">
+                    <div class="crew-watermark" aria-hidden="true">TANK</div>
+                    <figure class="crew-portrait">
+                        <img src="media/crew-tank.webp" alt="Tank, a green turtle in a cap, riding a yellow hover bike down a city road" width="760" height="952" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="crew-info">
+                        <p class="crew-part">Part Three &middot; Special Delivery</p>
+                        <h3>Tank <span>The Turtle</span></h3>
+                        <p class="crew-blurb">Slow, steady and nearly indestructible. Takes a beating, hits like a boulder.</p>
+                        <p>Eighty years of mail, one stolen pension. Tank has one last delivery to make.</p>
+                        <dl class="crew-facts">
+                            <div><dt>Playstyle</dt><dd>Tank</dd></div>
+                            <div><dt>Run speed</dt><dd>4.8 m/s</dd></div>
+                            <div><dt>Health</dt><dd>190</dd></div>
+                        </dl>
+                        <ul class="crew-stats" aria-label="Tank's stats">
+                            <li style="--v:.38"><span>Speed</span><b></b></li>
+                            <li style="--v:.5"><span>Boost</span><b></b></li>
+                            <li style="--v:1"><span>Health</span><b></b></li>
+                            <li style="--v:.6"><span>Attack</span><b></b></li>
+                            <li style="--v:.4"><span>Agility</span><b></b></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="crew-panel" role="tabpanel" id="panel-coralie" aria-labelledby="tab-coralie" tabindex="0" style="--hero:#ff5fb4">
+                    <div class="crew-watermark" aria-hidden="true">CORALIE</div>
+                    <figure class="crew-portrait">
+                        <img src="media/crew-coralie.webp" alt="Coralie, a mermaid with pink hair, aiming a harpoon gun outside the Neon Lounge" width="760" height="952" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="crew-info">
+                        <p class="crew-part">Part Four &middot; The Voice</p>
+                        <h3>Coralie <span>The Mermaid</span></h3>
+                        <p class="crew-blurb">Graceful, quick and way too smart. Her voice made her famous; her jumps keep her out of trouble.</p>
+                        <p>Moray's star singer, signed to his club forever. Tonight Coralie sings for herself.</p>
+                        <dl class="crew-facts">
+                            <div><dt>Playstyle</dt><dd>Agile support</dd></div>
+                            <div><dt>Run speed</dt><dd>6.6 m/s</dd></div>
+                            <div><dt>Health</dt><dd>100</dd></div>
+                        </dl>
+                        <ul class="crew-stats" aria-label="Coralie's stats">
+                            <li style="--v:.6"><span>Speed</span><b></b></li>
+                            <li style="--v:.62"><span>Boost</span><b></b></li>
+                            <li style="--v:.6"><span>Health</span><b></b></li>
+                            <li style="--v:.5"><span>Attack</span><b></b></li>
+                            <li style="--v:1"><span>Agility</span><b></b></li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="reel" id="reel" aria-labelledby="reel-title">
+            <div class="reel-head reveal">
+                <p class="kicker">In motion</p>
+                <h2 id="reel-title" class="section-title">Heists. Chases. Races. Something with tentacles.</h2>
+            </div>
+            <div class="reel-frame reveal">
+                <video muted loop playsinline preload="none" poster="media/reel-poster.webp" width="1280" height="634" aria-label="Gameplay reel: a treasure heist, a five-star police chase, a hover-car race, boxing at Fin Fitness and the Kraken fight" data-reel>
+                    <source src="media/reel.mp4" type="video/mp4">
+                </video>
+                <div class="reel-hud" aria-hidden="true">
+                    <span class="reel-rec">Live from Atlantis</span>
+                    <span class="reel-chapters">Heist &middot; Chase &middot; Race &middot; Gym &middot; Kraken</span>
+                </div>
+                <button class="reel-toggle" type="button" aria-pressed="false" data-reel-toggle>
+                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+                    <span data-reel-label>Play reel</span>
+                </button>
+            </div>
+            <p class="reel-note">Muted gameplay reel captured in the game.</p>
+        </section>
+
+        <section class="features section" id="features" aria-labelledby="features-title">
+            <div class="section-head reveal">
+                <p class="kicker">Features</p>
+                <h2 id="features-title" class="section-title">Life in a sunken city</h2>
+                <p>Cartoon creatures, big grins and no gore&nbsp;&mdash; with all the trouble a city of glass towers and neon can offer.</p>
+            </div>
+
+            <article class="feature reveal">
+                <figure class="feature-media">
+                    <img src="media/shot-night-1280.webp" srcset="media/shot-night-640.webp 640w, media/shot-night-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 56vw" alt="Downtown Atlantis at night, with neon towers and a hover car parked in the street" width="1280" height="720" loading="lazy" decoding="async">
+                </figure>
+                <div class="feature-copy">
+                    <p class="feature-num">01</p>
+                    <h3>A whole city under the sea</h3>
+                    <p>Walk, run, jump and brawl from the glass towers of downtown to the kelp forests, the docks and the bioluminescent trench. A full day and night passes every twelve minutes, and two elevated train lines cross the city&nbsp;&mdash; you ride inside the carriage.</p>
+                    <ul class="chips">
+                        <li>1.5 &times; 1.5 km open map</li>
+                        <li>Day &amp; night cycle</li>
+                        <li>Blue &amp; Green train lines</li>
+                        <li>32 doors to walk through</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="feature feature-flip reveal">
+                <figure class="feature-media">
+                    <img src="media/shot-chase-1600.webp" srcset="media/shot-chase-800.webp 800w, media/shot-chase-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 56vw" alt="A yellow hover car chased by Dolphin PD cruisers and a rotor pod at five wanted stars" width="1600" height="900" loading="lazy" decoding="async">
+                </figure>
+                <div class="feature-copy">
+                    <p class="feature-num">02</p>
+                    <h3>Six stars of trouble</h3>
+                    <p>Steal a car, start a fight, and the Dolphin PD comes running. Break their line of sight, hide in the kelp, pay a Cleaner Wrasse or walk into the station and pay the fine.</p>
+                    <ol class="wanted" aria-label="What each wanted level sends">
+                        <li><span aria-hidden="true">&#9733;</span> Officers on foot</li>
+                        <li><span aria-hidden="true">&#9733;&#9733;</span> Patrol cars and a patrol boat</li>
+                        <li><span aria-hidden="true">&#9733;&#9733;&#9733;</span> More cars and a rotor pod</li>
+                        <li><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;</span> SWAT, roadblocks&nbsp;&mdash; and now they shoot</li>
+                        <li><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> FBI sharks with harpoon guns</li>
+                        <li><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;&#9733;</span> Navy subs with torpedoes</li>
+                    </ol>
+                </div>
+            </article>
+
+            <article class="feature reveal">
+                <figure class="feature-media feature-media-stack">
+                    <img src="media/shot-race-1600.webp" srcset="media/shot-race-800.webp 800w, media/shot-race-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 56vw" alt="A green hover racer leading the pack around a neon-lit corner at Riptide Raceway" width="1600" height="900" loading="lazy" decoding="async">
+                    <img class="feature-inset" src="media/vehicles-1280.webp" alt="The seven ride types: hover cars, a hover bike, a speed boat, a torpedo jet, a rotor pod and a mini-sub" width="1280" height="400" loading="lazy" decoding="async">
+                </figure>
+                <div class="feature-copy">
+                    <p class="feature-num">03</p>
+                    <h3>Nothing down here rolls on wheels</h3>
+                    <p>Cars and bikes float over the road on glowing fans. Buy a ride, or carjack one from a crab on their way to work. Then take it to Riptide Raceway for three-lap hover races in three series.</p>
+                    <ul class="chips">
+                        <li>Coral Coupe</li>
+                        <li>Reef Rider</li>
+                        <li>Manta Glide</li>
+                        <li>Surf Skimmer</li>
+                        <li>Torpedo Jet</li>
+                        <li>Rotor Pod</li>
+                        <li>Bubble Sub</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="feature feature-flip reveal">
+                <figure class="feature-media feature-mosaic">
+                    <img src="media/shot-boxing-800.webp" alt="Gnash boxing a striped opponent in the Fin Fitness ring" width="800" height="450" loading="lazy" decoding="async">
+                    <img src="media/shot-darts-640.webp" alt="A game of darts against Salty Crab at the bar" width="640" height="360" loading="lazy" decoding="async">
+                    <img src="media/shot-archery-640.webp" alt="Archery at the Kelp Heights Archery Club" width="640" height="360" loading="lazy" decoding="async">
+                    <img src="media/shot-dining-640.webp" alt="Dinner brought under a silver cloche at the Golden Prawn" width="640" height="360" loading="lazy" decoding="async">
+                </figure>
+                <div class="feature-copy">
+                    <p class="feature-num">04</p>
+                    <h3>Take the night off</h3>
+                    <p>Box three rounds at Fin Fitness and learn the Power Strike from Coach Rex. Throw darts, arm-wrestle the regulars, shoot the gallery at Spearpoint Arms, eat at the Golden Prawn and keep your pearls safe at the Pearl Bank.</p>
+                    <ul class="chips">
+                        <li>Boxing &amp; training</li>
+                        <li>Darts &amp; arm wrestling</li>
+                        <li>Archery</li>
+                        <li>Shooting gallery</li>
+                        <li>Restaurants &amp; bars</li>
+                    </ul>
+                    <p class="footnote">On Android, the Lucky Lobster casino and race betting use in-game pearls only. They are not in the iPhone and iPad version.</p>
+                </div>
+            </article>
+
+            <div class="feature-grid">
+                <article class="mini-card reveal">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27 21 11M18 8l6 6M21 5l6 6M8 20l4 4M3 29l4-4" /></svg>
+                    <h3>Eight ways to fight</h3>
+                    <p>Fists &amp; feet, a trident, a stun eel, a harpoon gun, a bubble blaster, an urchin scatter, a homing torpedo launcher and an ink bomb.</p>
+                </article>
+                <article class="mini-card reveal">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 4h10l4 6-4 3v15H11V13l-4-3zM13 4c1 3 5 3 6 0" /></svg>
+                    <h3>Dress the part</h3>
+                    <p>Every hero wears what you buy at Shell Threads&nbsp;&mdash; from a tourist shirt to a captain's coat and a gold crown.</p>
+                </article>
+                <article class="mini-card reveal">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4zM16 22a5 5 0 1 0 0-10 5 5 0 0 0 0 10" /></svg>
+                    <h3>Snap the big moments</h3>
+                    <p>Busted, a podium, a job done: the game makes a photo card of your hero, ready to share.</p>
+                </article>
+                <article class="mini-card reveal">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 7h20v18H6zM6 12h20M11 3v6M21 3v6M10 17h4v4h-4z" /></svg>
+                    <h3>Friends &amp; homes</h3>
+                    <p>Each hero has a home. Visit friends, invite them to the cafe, the cinema or the theater, and hang out.</p>
+                </article>
+                <article class="mini-card reveal">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14a2 2 0 0 1 2 2v22a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM14 25h4" /></svg>
+                    <h3>Built for touch</h3>
+                    <p>Thumb-friendly controls, a weapon wheel, four quality presets and controls that adapt when you get behind the wheel.</p>
+                </article>
+                <article class="mini-card reveal">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4h15l4 4v20H7zM11 4v8h10V4M11 28v-9h10v9" /></svg>
+                    <h3>Save anywhere</h3>
+                    <p>An autosave, three save slots and no sign-in. Everything stays on your device.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="atlas" id="atlantis" aria-labelledby="atlas-title" data-atlas>
+            <div class="atlas-bg" aria-hidden="true">
+                <img class="is-active" data-atlas-bg="downtown" src="media/shot-aerial-1600.webp" alt="" width="1600" height="736" loading="lazy" decoding="async">
+                <img data-atlas-bg="coral" src="media/shot-reef-1280.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <img data-atlas-bg="kelp" src="media/shot-kelp-1280.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <img data-atlas-bg="harbor" src="media/shot-heist-1600.webp" alt="" width="1600" height="793" loading="lazy" decoding="async">
+                <img data-atlas-bg="underworld" src="media/shot-underworld-1600.webp" alt="" width="1600" height="793" loading="lazy" decoding="async">
+                <img data-atlas-bg="atlas" src="media/shot-labyrinth-1280.webp" alt="" width="1280" height="680" loading="lazy" decoding="async">
+                <img data-atlas-bg="raceway" src="media/shot-race-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+            </div>
+
+            <div class="atlas-inner">
+                <div class="section-head atlas-head reveal">
+                    <p class="kicker">Locations</p>
+                    <h2 id="atlas-title" class="section-title">Welcome to Atlantis</h2>
+                    <p>One streamed open map, about 4.8 km of road, and the Skyport Airfield on the north-east shelf for charter flights.</p>
+                </div>
+
+                <div class="atlas-ui">
+                    <div class="atlas-tabs" role="tablist" aria-label="Choose a district">
+                        <button type="button" role="tab" id="loc-tab-downtown" aria-controls="loc-downtown" aria-selected="true" data-key="downtown"><span>01</span>Downtown Atlantis</button>
+                        <button type="button" role="tab" id="loc-tab-coral" aria-controls="loc-coral" aria-selected="false" tabindex="-1" data-key="coral"><span>02</span>Coral Beach</button>
+                        <button type="button" role="tab" id="loc-tab-kelp" aria-controls="loc-kelp" aria-selected="false" tabindex="-1" data-key="kelp"><span>03</span>Kelp Heights</button>
+                        <button type="button" role="tab" id="loc-tab-harbor" aria-controls="loc-harbor" aria-selected="false" tabindex="-1" data-key="harbor"><span>04</span>Wreck Harbor</button>
+                        <button type="button" role="tab" id="loc-tab-underworld" aria-controls="loc-underworld" aria-selected="false" tabindex="-1" data-key="underworld"><span>05</span>The Underworld</button>
+                        <button type="button" role="tab" id="loc-tab-atlas" aria-controls="loc-atlas" aria-selected="false" tabindex="-1" data-key="atlas"><span>06</span>Mount Atlas</button>
+                        <button type="button" role="tab" id="loc-tab-raceway" aria-controls="loc-raceway" aria-selected="false" tabindex="-1" data-key="raceway"><span>07</span>Riptide Raceway</button>
+                    </div>
+
+                    <div class="atlas-panels">
+                        <article class="atlas-panel is-active" role="tabpanel" id="loc-downtown" aria-labelledby="loc-tab-downtown" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-aerial-800.webp" alt="Downtown Atlantis at night: glass towers, neon rooftops and a train viaduct" width="800" height="368" loading="lazy" decoding="async">
+                            <p class="atlas-tag">Neon on ancient stone</p>
+                            <h3>Downtown Atlantis</h3>
+                            <p>Glass towers and neon avenues built on the ruins of Poseidon's city. Traffic circles the fountain on Poseidon Plaza, rooftops grow coral and trains run overhead.</p>
+                            <ul class="chips"><li>Poseidon Plaza</li><li>Pearl Bank</li><li>Neon Cinema</li><li>Sub docks</li></ul>
+                        </article>
+                        <article class="atlas-panel" role="tabpanel" id="loc-coral" aria-labelledby="loc-tab-coral" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-reef-640.webp" alt="A shark swimming over the coral reef at Coral Beach" width="640" height="360" loading="lazy" decoding="async">
+                            <p class="atlas-tag">Sunshine and tourists</p>
+                            <h3>Coral Beach</h3>
+                            <p>A pastel reef boulevard with a neon boardwalk, art-deco hotels, a reef cave and the marina. Tourists here tip in pearls.</p>
+                            <ul class="chips"><li>Neon boardwalk</li><li>Coral Theater</li><li>The marina</li><li>Reef cave</li></ul>
+                        </article>
+                        <article class="atlas-panel" role="tabpanel" id="loc-kelp" aria-labelledby="loc-tab-kelp" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-kelp-640.webp" alt="Tall kelp forest beside the shell-house suburbs of Kelp Heights" width="640" height="360" loading="lazy" decoding="async">
+                            <p class="atlas-tag">Lose the cops in the kelp</p>
+                            <h3>Kelp Heights</h3>
+                            <p>A giant kelp forest around shell-house suburbs. The kelp hides you from the police, and Auntie Nori's tea takes exactly seven minutes.</p>
+                            <ul class="chips"><li>Kelp Tea House</li><li>Archery Club</li><li>Shell grotto</li><li>Kelp Cafe</li></ul>
+                        </article>
+                        <article class="atlas-panel" role="tabpanel" id="loc-harbor" aria-labelledby="loc-tab-harbor" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-heist-800.webp" alt="A treasure chest bursting with gold inside a sunken galleon" width="800" height="397" loading="lazy" decoding="async">
+                            <p class="atlas-tag">Rust, cranes and trouble</p>
+                            <h3>Wreck Harbor</h3>
+                            <p>A sunken galleon, cargo cranes and container yards. The Barracuda Boys charge a &ldquo;fee&rdquo; to anyone who walks past.</p>
+                            <ul class="chips"><li>Sunken galleon</li><li>Barracuda hideouts</li><li>Rusty Anchor</li><li>Container yards</li></ul>
+                        </article>
+                        <article class="atlas-panel" role="tabpanel" id="loc-underworld" aria-labelledby="loc-tab-underworld" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-underworld-800.webp" alt="A ring-shaped ancient gate glowing over bioluminescent plants in the trench" width="800" height="397" loading="lazy" decoding="async">
+                            <p class="atlas-tag">Where old Atlantis sank deepest</p>
+                            <h3>The Underworld</h3>
+                            <p>A bioluminescent trench of hydrothermal vents and ancient stone. Somewhere past the Sunken Gate lies Poseidon's Vault&nbsp;&mdash; and something guards it.</p>
+                            <ul class="chips"><li>The Sunken Gate</li><li>Hydrothermal vents</li><li>Abyss Lab</li><li>The Kraken's lair</li></ul>
+                        </article>
+                        <article class="atlas-panel" role="tabpanel" id="loc-atlas" aria-labelledby="loc-tab-atlas" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-labyrinth-640.webp" alt="Giant glowing crystals inside the Labyrinth of Mount Atlas" width="640" height="340" loading="lazy" decoding="async">
+                            <p class="atlas-tag">A maze inside the mountain</p>
+                            <h3>Mount Atlas</h3>
+                            <p>A craggy terraced seamount. An Atlantean gate in its cliff leads into the Labyrinth: crystal grottos, glow-mushroom halls, lava vents and sunken ruins.</p>
+                            <ul class="chips"><li>The Labyrinth</li><li>Crystal grottos</li><li>Lava vents</li><li>Ranger Reed</li></ul>
+                        </article>
+                        <article class="atlas-panel" role="tabpanel" id="loc-raceway" aria-labelledby="loc-tab-raceway" tabindex="0">
+                            <img class="atlas-thumb" src="media/shot-race-800.webp" alt="Hover racers on the neon-edged track at Riptide Raceway" width="800" height="450" loading="lazy" decoding="async">
+                            <p class="atlas-tag">Boost on the straights</p>
+                            <h3>Riptide Raceway</h3>
+                            <p>A floodlit hover-race circuit in the south-east, with grandstands, a pit lane, a hairpin and a chicane. Tuck into the slipstream and pass.</p>
+                            <ul class="chips"><li>Rookie Cup</li><li>Pro Series</li><li>The Champions</li><li>Five AI rivals</li></ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="missions section" id="missions" aria-labelledby="missions-title">
+            <div class="section-head reveal">
+                <p class="kicker">Missions</p>
+                <h2 id="missions-title" class="section-title">A story told in four parts</h2>
+                <p>Take jobs from starfish fixers across the city. Every job opens with a cutscene, and when one hero's part is done, they meet the next hero, who takes over.</p>
+            </div>
+
+            <ol class="chapters">
+                <li class="chapter reveal" style="--hero:#ff5252">
+                    <figure><img src="media/shot-gnash-800.webp" alt="A neon title card announcing Gnash at the gate of Atlantis" width="800" height="450" loading="lazy" decoding="async"></figure>
+                    <div class="chapter-body">
+                        <p class="chapter-part">Part One <span>Gnash</span></p>
+                        <h3>Teeth</h3>
+                        <ul class="jobs">
+                            <li><span class="job-type">Race</span><strong>Downtown Dash</strong><p>Ring by ring through the Neon Canyon, before the clock bites.</p></li>
+                            <li><span class="job-type">Combat</span><strong>Barracuda Cleanup</strong><p>The Barracuda Boys moved onto Rusty Rosa's docks. Show them the door.</p></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="chapter reveal" style="--hero:#ffd23f">
+                    <figure><img src="media/shot-flickchase-800.webp" alt="A hover car racing down a downtown avenue" width="800" height="397" loading="lazy" decoding="async"></figure>
+                    <div class="chapter-body">
+                        <p class="chapter-part">Part Two <span>Flick</span></p>
+                        <h3>Badge</h3>
+                        <ul class="jobs">
+                            <li><span class="job-type">Delivery</span><strong>Pearl Courier</strong><p>Run Moray's pearl case to Coral Beach. Your old unit may take an interest.</p></li>
+                            <li><span class="job-type">Steal</span><strong>Off the Air</strong><p>Steal the Reef Radio van back from the gang's stash. Every dent costs pearls.</p></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="chapter reveal" style="--hero:#8ee04e">
+                    <figure><img src="media/shot-heist-800.webp" alt="Tank cheering beside an open treasure chest in a sunken galleon" width="800" height="397" loading="lazy" decoding="async"></figure>
+                    <div class="chapter-body">
+                        <p class="chapter-part">Part Three <span>Tank</span></p>
+                        <h3>Special Delivery</h3>
+                        <ul class="jobs">
+                            <li><span class="job-type">Delivery</span><strong>Kelp Tea Run</strong><p>Get Old Pete's tea downtown before it goes cold. Mind what's under the tea.</p></li>
+                            <li><span class="job-type">Heist</span><strong>Galleon Grab</strong><p>Crack the strongroom in Moray's galleon, then lose the cops.</p></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="chapter reveal" style="--hero:#ff5fb4">
+                    <figure><img src="media/shot-kraken-800.webp" alt="Coralie facing the giant red Kraken in its lair" width="800" height="450" loading="lazy" decoding="async"></figure>
+                    <div class="chapter-body">
+                        <p class="chapter-part">Part Four <span>Coralie</span></p>
+                        <h3>The Voice</h3>
+                        <ul class="jobs">
+                            <li><span class="job-type">Tail</span><strong>Into the Underworld</strong><p>Follow Moray's foreman to the dig. Keep back and stay out of sight.</p></li>
+                            <li><span class="job-type">Boss</span><strong>The Kraken</strong><p>Something huge sleeps by the vault. Learn the Power Strike and bring a harpoon.</p></li>
+                            <li class="job-locked"><span class="job-type">Finale</span><strong>Classified</strong><p>Sealed since the Big Splash. Play to find out.</p></li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
+
+            <article class="side-job reveal">
+                <img src="media/shot-labyrinth-640.webp" alt="" width="640" height="340" loading="lazy" decoding="async">
+                <div>
+                    <p class="kicker">Side job &middot; any hero &middot; replayable</p>
+                    <h3>Lost in the Labyrinth</h3>
+                    <p>Somebody is always lost in the maze inside Mount Atlas. Talk to Ranger Reed, follow their cries for help and lead them back out for 350 pearls.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+            <div class="section-head reveal">
+                <p class="kicker">Screenshots</p>
+                <h2 id="gallery-title" class="section-title">Postcards from the deep</h2>
+                <p>Select a picture to view it larger.</p>
+            </div>
+            <ul class="gallery-grid" data-gallery>
+                <li class="g-big"><button type="button" data-full="media/shot-gate-1600.webp" data-caption="The four heroes at the Atlantean gate in Mount Atlas (promotional art)"><img src="media/shot-gate-800.webp" alt="The four heroes at the Atlantean gate in Mount Atlas" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-chase-1600.webp" data-caption="A five-star chase downtown"><img src="media/shot-chase-800.webp" alt="A five-star chase downtown" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-kraken-1600.webp" data-caption="Coralie takes on the Kraken"><img src="media/shot-kraken-800.webp" alt="Coralie takes on the Kraken" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li class="g-wide"><button type="button" data-full="media/shot-aerial-1600.webp" data-caption="Atlantis at night (promotional art)"><img src="media/shot-aerial-800.webp" alt="Atlantis at night" width="800" height="368" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-race-1600.webp" data-caption="Hover racing at Riptide Raceway"><img src="media/shot-race-800.webp" alt="Hover racing at Riptide Raceway" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-boxing-1600.webp" data-caption="Three rounds in the ring at Fin Fitness"><img src="media/shot-boxing-800.webp" alt="Three rounds in the ring at Fin Fitness" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-gnash-1600.webp" data-caption="Part One: Gnash arrives in Atlantis"><img src="media/shot-gnash-800.webp" alt="Gnash arrives in Atlantis" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li class="g-wide"><button type="button" data-full="media/shot-heist-1600.webp" data-caption="Cracking the galleon's strongroom"><img src="media/shot-heist-800.webp" alt="Cracking the galleon's strongroom" width="800" height="397" loading="lazy" decoding="async"></button></li>
+                <li class="g-big"><button type="button" data-full="media/shot-downtown-1600.webp" data-caption="Downtown Atlantis from above (promotional art)"><img src="media/shot-downtown-800.webp" alt="Downtown Atlantis from above" width="800" height="450" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-labyrinth-1280.webp" data-caption="Crystal grottos in the Labyrinth"><img src="media/shot-labyrinth-640.webp" alt="Crystal grottos in the Labyrinth" width="640" height="340" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-outfit-1280.webp" data-caption="A new look at Shell Threads"><img src="media/shot-outfit-640.webp" alt="A new look at Shell Threads" width="640" height="360" loading="lazy" decoding="async"></button></li>
+                <li><button type="button" data-full="media/shot-casino-1600.webp" data-caption="The Lucky Lobster casino (Android only; in-game pearls only)"><img src="media/shot-casino-800.webp" alt="The Lucky Lobster casino" width="800" height="450" loading="lazy" decoding="async"></button></li>
+            </ul>
+            <p class="gallery-note">Screenshots and the reel were captured before the 0.8.8 character update. Images marked &ldquo;promotional art&rdquo; are in-game scenes repainted for marketing.</p>
+        </section>
+
+        <section class="play" id="play" aria-labelledby="play-title">
+            <div class="play-bg" aria-hidden="true">
+                <img src="media/shot-aerial-1600.webp" alt="" width="1600" height="736" loading="lazy" decoding="async">
+            </div>
+            <div class="play-inner reveal">
+                <img class="play-logo" src="media/logo.webp" alt="" width="1200" height="377" loading="lazy" decoding="async">
+                <h2 id="play-title">Dive in soon</h2>
+                <p>Underworld of Atlantis is coming to Google Play and the App Store for Android phones and tablets, iPhone and iPad.</p>
+                <ul class="play-points">
+                    <li>Single-player</li>
+                    <li>Fully offline</li>
+                    <li>No in-app purchases</li>
+                    <li>No third-party ads</li>
+                </ul>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="../index.html#contact">Contact Hobby Studio</a>
+                    <a class="btn btn-ghost" href="privacy_policy.html">Privacy policy</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="../index.html">Hobby<span>Studio</span></a>
+        <nav aria-label="Footer">
+            <a href="../index.html#games">All games</a>
+            <a href="privacy_policy.html">Privacy policy</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+        <div class="footer-socials" role="group" aria-label="Hobby Studio on social media">
+            <a href="https://www.instagram.com/hobbystudio.25/" target="_blank" rel="noopener noreferrer" aria-label="Hobby Studio on Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@hobbystudio.25" target="_blank" rel="noopener noreferrer" aria-label="Hobby Studio on YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg>
+            </a>
+            <a href="https://x.com/hobbystudio25" target="_blank" rel="noopener noreferrer" aria-label="Hobby Studio on X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+            </a>
+        </div>
+        <p>&copy; 2026 Hobby Studio. Underworld of Atlantis is made with Godot.</p>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Screenshot viewer" data-lightbox>
+        <figure>
+            <img alt="" data-lightbox-img>
+            <figcaption data-lightbox-caption></figcaption>
+        </figure>
+        <button class="lb-btn lb-close" type="button" aria-label="Close" data-lightbox-close>&times;</button>
+        <button class="lb-btn lb-prev" type="button" aria-label="Previous screenshot" data-lightbox-prev>&#8249;</button>
+        <button class="lb-btn lb-next" type="button" aria-label="Next screenshot" data-lightbox-next>&#8250;</button>
+    </dialog>
+
+    <script src="game.js" defer></script>
+</body>
+</html>
