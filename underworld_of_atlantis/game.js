@@ -124,25 +124,28 @@
         });
     }
 
-    /* Gameplay reel: plays only while visible, with a user override */
-    const video = $('[data-reel]');
-    const reelToggle = $('[data-reel-toggle]');
-    const reelLabel = $('[data-reel-label]');
-    if (video && reelToggle) {
+    /* Background gameplay video in the hero: fades in over the key art, plays only while visible */
+    const video = $('[data-hero-video]');
+    const videoToggle = $('[data-hero-toggle]');
+    const videoLabel = $('[data-hero-toggle-label]');
+    if (video && videoToggle) {
         let userPaused = reduceMotion.matches;
+        let visible = true;
+        videoToggle.hidden = false;
         const sync = () => {
             const playing = !video.paused;
-            reelToggle.setAttribute('aria-pressed', String(playing));
-            reelLabel.textContent = playing ? 'Pause reel' : 'Play reel';
+            videoToggle.setAttribute('aria-pressed', String(playing));
+            videoLabel.textContent = playing ? 'Pause video' : 'Play video';
         };
         const play = () => {
-            if (video.preload === 'none') video.preload = 'auto';
+            if (video.preload !== 'auto') video.preload = 'auto';
             const attempt = video.play();
             if (attempt) attempt.catch(sync);
         };
+        video.addEventListener('playing', () => video.classList.add('is-playing'));
         video.addEventListener('play', sync);
         video.addEventListener('pause', sync);
-        reelToggle.addEventListener('click', () => {
+        videoToggle.addEventListener('click', () => {
             if (video.paused) {
                 userPaused = false;
                 play();
@@ -154,11 +157,19 @@
         if ('IntersectionObserver' in window) {
             new IntersectionObserver((entries) => {
                 entries.forEach((entry) => {
-                    if (entry.isIntersecting && !userPaused) play();
-                    else if (!entry.isIntersecting) video.pause();
+                    visible = entry.isIntersecting;
+                    if (visible && !userPaused) play();
+                    else if (!visible) video.pause();
                 });
-            }, { threshold: .35 }).observe(video);
+            }, { threshold: .1 }).observe(video.closest('.hero'));
+        } else if (!userPaused) {
+            play();
         }
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) video.pause();
+            else if (visible && !userPaused) play();
+        });
+        sync();
     }
 
     /* Screenshot lightbox */

@@ -63,8 +63,11 @@
 
     <main id="main">
         <section class="hero" id="top" aria-labelledby="hero-title">
-            <div class="hero-media" aria-hidden="true">
-                <img src="media/keyart-1920.webp" srcset="media/keyart-960.webp 960w, media/keyart-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" fetchpriority="high" data-parallax>
+            <div class="hero-media" aria-hidden="true" data-parallax>
+                <img src="media/keyart-1920.webp" srcset="media/keyart-960.webp 960w, media/keyart-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" fetchpriority="high">
+                <video class="hero-video" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" data-hero-video>
+                    <source src="media/reel.mp4" type="video/mp4">
+                </video>
             </div>
             <div class="hero-rays" aria-hidden="true"></div>
             <div class="hero-caustics" aria-hidden="true"></div>
@@ -80,21 +83,23 @@
                 </div>
                 <div class="hero-foot">
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#reel">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
-                            Watch the action
-                        </a>
-                        <a class="btn btn-ghost" href="#crew">Meet the crew</a>
+                        <a class="btn btn-primary" href="#crew">Meet the crew</a>
+                        <a class="btn btn-ghost" href="#atlantis">Explore Atlantis</a>
                     </div>
-                    <ul class="platforms" aria-label="Platforms">
-                        <li>Coming soon</li>
-                        <li>Google Play</li>
-                        <li>App Store</li>
-                        <li>iPhone &amp; iPad</li>
-                    </ul>
+                    <div class="stores">
+                        <p class="stores-label">Coming soon</p>
+                        <ul class="store-badges" aria-label="Coming soon to these stores">
+                            <li><img src="media/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></li>
+                            <li><img src="media/badge-google-play.png" alt="Get it on Google Play" width="564" height="168"></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
-            <a class="scroll-cue" href="#pillars" aria-label="Scroll to the game overview"><span></span></a>
+            <button class="hero-video-toggle" type="button" aria-pressed="false" hidden data-hero-toggle>
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
+                <span data-hero-toggle-label>Play video</span>
+            </button>
         </section>
 
         <section class="pillars" id="pillars" aria-label="The game at a glance">
@@ -284,28 +289,6 @@
             </div>
         </section>
 
-        <section class="reel" id="reel" aria-labelledby="reel-title">
-            <div class="reel-head reveal">
-                <p class="kicker">In motion</p>
-                <h2 id="reel-title" class="section-title">Heists. Chases. Races. Something with tentacles.</h2>
-            </div>
-            <div class="reel-frame reveal">
-                <video muted loop playsinline preload="none" poster="media/reel-poster.webp" width="1280" height="634" aria-label="Gameplay reel: a treasure heist, a five-star police chase, a hover-car race, boxing at Fin Fitness and the Kraken fight" data-reel>
-                    <source src="media/reel.mp4" type="video/mp4">
-                </video>
-                <div class="reel-hud" aria-hidden="true">
-                    <span class="reel-rec">Live from Atlantis</span>
-                    <span class="reel-chapters">Heist &middot; Chase &middot; Race &middot; Gym &middot; Kraken</span>
-                </div>
-                <button class="reel-toggle" type="button" aria-pressed="false" data-reel-toggle>
-                    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
-                    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>
-                    <span data-reel-label>Play reel</span>
-                </button>
-            </div>
-            <p class="reel-note">Muted gameplay reel captured in the game.</p>
-        </section>
-
         <section class="features section" id="features" aria-labelledby="features-title">
             <div class="section-head reveal">
                 <p class="kicker">Features</p>
@@ -315,7 +298,7 @@
 
             <article class="feature reveal">
                 <figure class="feature-media">
-                    <img src="media/shot-night-1280.webp" srcset="media/shot-night-640.webp 640w, media/shot-night-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 56vw" alt="Downtown Atlantis at night, with neon towers and a hover car parked in the street" width="1280" height="720" loading="lazy" decoding="async">
+                    <img src="media/shot-downtown-1600.webp" srcset="media/shot-downtown-800.webp 800w, media/shot-downtown-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 56vw" alt="Downtown Atlantis from above: glass towers, coral rooftops, elevated train lines and schools of fish under shafts of sunlight" width="1600" height="900" loading="lazy" decoding="async">
                 </figure>
                 <div class="feature-copy">
                     <p class="feature-num">01</p>
@@ -595,7 +578,7 @@
                 <li><button type="button" data-full="media/shot-outfit-1280.webp" data-caption="A new look at Shell Threads"><img src="media/shot-outfit-640.webp" alt="A new look at Shell Threads" width="640" height="360" loading="lazy" decoding="async"></button></li>
                 <li><button type="button" data-full="media/shot-casino-1600.webp" data-caption="The Lucky Lobster casino (Android only; in-game pearls only)"><img src="media/shot-casino-800.webp" alt="The Lucky Lobster casino" width="800" height="450" loading="lazy" decoding="async"></button></li>
             </ul>
-            <p class="gallery-note">Screenshots and the reel were captured before the 0.8.8 character update. Images marked &ldquo;promotional art&rdquo; are in-game scenes repainted for marketing.</p>
+            <p class="gallery-note">Screenshots and the background video were captured before the 0.8.8 character update. Images marked &ldquo;promotional art&rdquo; are in-game scenes repainted for marketing.</p>
         </section>
 
         <section class="play" id="play" aria-labelledby="play-title">
