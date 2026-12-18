@@ -475,13 +475,13 @@ button {
 }
 
 .hero-eyebrow {
-    margin: 0 0 6px;
+    margin: 10px 0 0;
     font: 700 clamp(.78rem, 1.4vw, .95rem)/1 var(--label);
     letter-spacing: .38em;
     text-transform: uppercase;
     color: #d7f6ff;
     text-shadow: 0 2px 12px rgba(0, 0, 0, .7);
-    animation: rise .9s .1s both;
+    animation: rise .9s .45s both;
 }
 
 .hero-eyebrow span {
@@ -497,7 +497,7 @@ button {
 }
 
 .hero-logo {
-    margin: 10px 0 0;
+    margin: 0;
     line-height: 0;
     animation: logo-in 1.1s .2s cubic-bezier(.2, .8, .2, 1.15) both;
 }
@@ -511,15 +511,6 @@ button {
 @keyframes logo-in {
     from { opacity: 0; transform: translateY(-24px) scale(.92); filter: blur(8px); }
     to { opacity: 1; transform: none; filter: none; }
-}
-
-.hero-tagline {
-    margin: 4px 0 0;
-    font: 400 clamp(1.1rem, 2.2vw, 1.55rem)/1.2 var(--display);
-    letter-spacing: .06em;
-    color: var(--gold);
-    text-shadow: 0 0 18px rgba(255, 201, 60, .55), 0 3px 10px rgba(0, 0, 0, .8);
-    animation: rise .9s .45s both;
 }
 
 .hero-foot {
